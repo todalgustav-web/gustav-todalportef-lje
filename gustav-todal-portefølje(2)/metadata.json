@@ -1,0 +1,6 @@
+{
+  "name": "Gustav Todal Portefølje",
+  "description": "En interaktiv design-portefølje for Gustav Todal, som viser fram spillprosjektene Sigmadle og Slange i tre ulike visuelle stilretninger: Klassisk, Bold og Premium Mørk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
