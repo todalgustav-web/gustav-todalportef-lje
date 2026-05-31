@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,600&family=DM+Mono:wght@300;400&family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif-garamond: "Cormorant Garamond", serif;
+  --font-mono-dm: "DM Mono", monospace;
+  --font-sans-bebas: "Bebas Neue", sans-serif;
+  --font-sans-pj: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #111111;
+  font-family: var(--font-mono-dm), monospace;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
